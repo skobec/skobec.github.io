@@ -24,7 +24,7 @@ export default defineNuxtConfig({
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
         { rel: 'apple-touch-icon', href: '/images/avatar.jpg' },
-        { rel: 'preload', as: 'image', href: '/images/portrait.jpg', fetchpriority: 'high' },
+        { rel: 'preload', as: 'image', href: '/images/avatar.jpg', fetchpriority: 'high' },
       ],
       script: [
         {

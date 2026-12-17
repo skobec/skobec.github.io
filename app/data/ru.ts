@@ -41,7 +41,6 @@ export const ru: SiteContent = {
     primaryCta: 'Обсудить проект',
     secondaryCta: 'Скачать резюме',
     avatarAlt: 'Аватар Романа Скобцова',
-    portraitAlt: 'Портрет Романа Скобцова',
     portraitBadge: '13+ лет в frontend',
     portraitCaption: 'Frontend Team Lead / Kazan',
   },

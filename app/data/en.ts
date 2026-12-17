@@ -41,7 +41,6 @@ export const en: SiteContent = {
     primaryCta: 'Discuss a project',
     secondaryCta: 'Download CV',
     avatarAlt: 'Roman Skobtsov avatar',
-    portraitAlt: 'Portrait of Roman Skobtsov',
     portraitBadge: '13+ years in frontend',
     portraitCaption: 'Frontend Team Lead / Kazan',
   },

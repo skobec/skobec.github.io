@@ -80,33 +80,30 @@ function onLeave() {
         @pointerleave="onLeave"
       >
         <div class="hero__visual-inner">
-          <div class="hero__portrait">
-            <img
-              src="/images/portrait.jpg"
-              :alt="content.hero.portraitAlt"
-              width="1024"
-              height="950"
-              loading="eager"
-              fetchpriority="high"
-            />
-            <span class="hero__portrait-shade" aria-hidden="true" />
-            <div class="hero__badge">
-              <UiIcon name="spark" :size="15" />
-              {{ content.hero.portraitBadge }}
-            </div>
-            <div class="hero__caption" aria-hidden="true">
-              {{ content.hero.portraitCaption }}
+          <span class="hero__ring" aria-hidden="true" />
+          <span class="hero__ring hero__ring--two" aria-hidden="true" />
+
+          <div class="hero__photo">
+            <div class="hero__photo-inner">
+              <img
+                src="/images/avatar.jpg"
+                :alt="content.hero.avatarAlt"
+                width="640"
+                height="640"
+                loading="eager"
+                fetchpriority="high"
+              />
+              <span class="hero__photo-shade" aria-hidden="true" />
             </div>
           </div>
 
-          <div class="hero__avatar">
-            <img
-              src="/images/avatar.jpg"
-              :alt="content.hero.avatarAlt"
-              width="640"
-              height="640"
-              loading="eager"
-            />
+          <div class="hero__badge">
+            <UiIcon name="spark" :size="15" />
+            {{ content.hero.portraitBadge }}
+          </div>
+
+          <div class="hero__caption" aria-hidden="true">
+            {{ content.hero.portraitCaption }}
           </div>
 
           <div class="hero__float" aria-hidden="true">

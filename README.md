@@ -22,7 +22,7 @@ app/
   pages/                  index.vue (RU), en.vue (EN)
   plugins/                reveal.client.ts — анимации появления
 public/
-  images/                 avatar.jpg, portrait.jpg
+  images/                 avatar.jpg
   resume/                 PDF-резюме
   favicon.svg, robots.txt, sitemap.xml, .nojekyll
 .github/workflows/deploy.yml  сборка и деплой на GitHub Pages

@@ -6,7 +6,7 @@ export function usePageSeo(locale: 'ru' | 'en') {
   const site = 'https://skobec.github.io'
   const path = locale === 'en' ? '/en' : '/'
   const url = `${site}${path}`
-  const image = `${site}/images/portrait.jpg`
+  const image = `${site}/images/avatar.jpg`
 
   useHead({
     htmlAttrs: { lang: locale },
@@ -74,11 +74,11 @@ export function usePageSeo(locale: 'ru' | 'en') {
     ogDescription: c.meta.description,
     ogUrl: url,
     ogImage: image,
-    ogImageWidth: 1024,
-    ogImageHeight: 950,
-    ogImageAlt: c.hero.portraitAlt,
+    ogImageWidth: 640,
+    ogImageHeight: 640,
+    ogImageAlt: c.hero.avatarAlt,
     ogLocale: locale === 'en' ? 'en_US' : 'ru_RU',
-    twitterCard: 'summary_large_image',
+    twitterCard: 'summary',
     twitterTitle: c.meta.title,
     twitterDescription: c.meta.description,
     twitterImage: image,

@@ -98,7 +98,6 @@ export interface SiteContent {
     primaryCta: string
     secondaryCta: string
     avatarAlt: string
-    portraitAlt: string
     portraitBadge: string
     portraitCaption: string
   }
