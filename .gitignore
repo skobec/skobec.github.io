@@ -1,48 +1,36 @@
-portfol/gkh-smart/.idea/workspace.xml
-*.xml
-portfol/metrostroy/.idea/workspace.xml
-portfol/gkh-smart.rar
-portfol/kids_old.rar
-portfol/kids/.idea/workspace.xml
-portfol/kids — копия/.idea/workspace.xml
-portfol/kids/.idea/workspace.xml
-portfol/kids/.idea/workspace.xml
-*.xml
-portfol/metrostroy/project000.html
-portfol/metrostroy/.idea/workspace.xml
-portfol/kids/.idea/workspace.xml
-portfol/metrostroy/.idea/workspace.xml
-*.xml
-portfol/metrostroy/.idea/workspace.xml
-portfol/metrostroy/.idea/workspace.xmlportfol/metrostroy/.idea/workspace.xml
-portfol/metrostroy.rar
-*.xml
-portfol/Public/.idea/workspace.xml
-portfol/MFC/images/slider/плакат_А0_жилстрой.jpg
+# Nuxt
+.nuxt
+.output
+.data
+.nitro
+.cache
+dist
 
-portfol/MFC/images/slider/плакат_А0_жилстрой.jpg
+# Dependencies
+node_modules
 
-portfol/MFC/images/slider/плакат_А0_жилстрой.jpg
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
-portfol/MFC/images/slider/плакат_А0_жилстрой.jpg
+# Env
+.env
+.env.*
+!.env.example
 
-portfol/MFC/images/slider/плакат_А0_жилстрой.jpg
+# OS / IDE
+.DS_Store
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 
-portfol/MFC/images/slider/плакат_А0_жилстрой.jpg
-
-portfol/MFC/images/slider/плакат_А0_жилстрой.jpg
-
-portfol/MFC/images/slider/плакат_А0_жилстрой.jpg
-
-portfol/MFC/images/slider/плакат_А0_жилстрой.jpg
-
-portfol/MFC/images/slider/плакат_А0_жилстрой.jpg
-
-portfol/MFC/images/slider/плакат_А0_жилстрой.jpg
-
-portfol/MFC/images/slider/плакат_А0_жилстрой.jpg
-
-portfol/MFC/images/slider/плакат_А0_жилстрой.jpg
-
-\.DS_Store
-testpage/css/style.css.map
+# Local
+*.local
