@@ -4,7 +4,7 @@ import { en } from '~/data/en'
 export function usePageSeo(locale: 'ru' | 'en') {
   const c = locale === 'en' ? en : ru
   const site = 'https://skobec.github.io'
-  const path = locale === 'en' ? '/en' : '/'
+  const path = locale === 'en' ? '/en/' : '/'
   const url = `${site}${path}`
   const image = `${site}/images/avatar.jpg`
 
@@ -13,7 +13,7 @@ export function usePageSeo(locale: 'ru' | 'en') {
     link: [
       { rel: 'canonical', href: url },
       { rel: 'alternate', hreflang: 'ru', href: `${site}/` },
-      { rel: 'alternate', hreflang: 'en', href: `${site}/en` },
+      { rel: 'alternate', hreflang: 'en', href: `${site}/en/` },
       { rel: 'alternate', hreflang: 'x-default', href: `${site}/` },
     ],
     script: [

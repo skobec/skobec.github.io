@@ -6,10 +6,10 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://skobec.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://skobec.github.io/en"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skobec.github.io/en/"/>
   </url>
   <url>
-    <loc>https://skobec.github.io/en</loc>
+    <loc>https://skobec.github.io/en/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>

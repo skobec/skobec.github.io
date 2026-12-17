@@ -56,7 +56,7 @@ watch(
   <header class="header" :class="{ 'is-scrolled': scrolled }">
     <div class="header__progress" :style="{ transform: `scaleX(${progress})` }" aria-hidden="true" />
     <div class="container header__inner">
-      <NuxtLink :to="locale === 'en' ? '/en' : '/'" class="brand" :aria-label="`${content.hero.firstName} ${content.hero.lastName}`">
+      <NuxtLink :to="locale === 'en' ? '/en/' : '/'" class="brand" :aria-label="`${content.hero.firstName} ${content.hero.lastName}`">
         <span class="brand__mark" aria-hidden="true">RS</span>
         <span class="brand__text">
           <strong>{{ content.hero.firstName }} {{ content.hero.lastName }}</strong>
@@ -81,7 +81,7 @@ watch(
             RU
           </NuxtLink>
           <NuxtLink
-            :to="{ path: '/en', hash: route.hash }"
+            :to="{ path: '/en/', hash: route.hash }"
             class="lang__item"
             :class="{ 'is-active': locale === 'en' }"
             :aria-current="locale === 'en' ? 'true' : undefined"
@@ -149,7 +149,7 @@ watch(
               RU
             </NuxtLink>
             <NuxtLink
-              :to="{ path: '/en', hash: route.hash }"
+              :to="{ path: '/en/', hash: route.hash }"
               class="lang__item"
               :class="{ 'is-active': locale === 'en' }"
             >

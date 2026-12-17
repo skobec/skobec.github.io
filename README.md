@@ -5,7 +5,7 @@
 ## Стек
 
 - [Nuxt 4](https://nuxt.com) + Vue 3 + TypeScript, статическая генерация (`nuxt generate`)
-- Собственная i18n без библиотек: RU (`/`) и EN (`/en`), тексты в `app/data/ru.ts` и `app/data/en.ts`
+- Собственная i18n без библиотек: RU (`/`) и EN (`/en/`), тексты в `app/data/ru.ts` и `app/data/en.ts`
 - Свой CSS в `app/assets/css/main.css`, шрифты self-hosted (`@fontsource-variable/unbounded`, `@fontsource-variable/manrope`)
 - Тёмная тема по умолчанию + светлая, выбор сохраняется в `localStorage`
 - Анимации появления на `IntersectionObserver`, с поддержкой `prefers-reduced-motion`
