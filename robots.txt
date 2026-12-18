@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://skobec.github.io/sitemap.xml

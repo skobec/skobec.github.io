@@ -9,6 +9,20 @@ dist
 # Dependencies
 node_modules
 
+# Generated site output (published via GitHub Actions, kept out of git)
+/index.html
+/200.html
+/404.html
+/_nuxt/
+/_payload.json
+/en/
+/.nojekyll
+/favicon.svg
+/images/
+/resume/
+/robots.txt
+/sitemap.xml
+
 # Logs
 logs
 *.log
